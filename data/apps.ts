@@ -6,17 +6,26 @@ export const APPS: AppData[] = [
     id: 'growth-os',
     name: 'Growth OS',
     description:
-      'Plataforma operativa ERP/CRM multi-workspace con gestión de leads, proyectos, portal público para clientes, RRHH, contabilidad, bóveda de accesos y 37 funciones serverless.',
-    url: 'https://eyeroniq.space',
+      'Plataforma operativa ERP/CRM multi-workspace con gestión de leads, campañas de Meta/Google Ads, objetivos, reportes ejecutivos, calendario de contenido y portal interactivo.',
+    url: 'https://eyeroniq.space/demo/cliente/eyeroniq',
     version: '3.4.0',
     category: 'CRM & Operaciones',
     screenshot: '/screenshots/growth-os.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/growth-os/demo-overview.jpg', caption: 'Portal Growth OS · Resumen y KPIs del Workspace' },
+      { src: '/screenshots/gallery/growth-os/tab-crm.jpg', caption: 'Módulo CRM · Leads y Seguimiento Comercial' },
+      { src: '/screenshots/gallery/growth-os/tab-3.jpg', caption: 'Ads · Métricas de Meta Ads y CPA en Vivo' },
+      { src: '/screenshots/gallery/growth-os/tab-2.jpg', caption: 'Contenido · Calendario Editorial y Piezas' },
+      { src: '/screenshots/gallery/growth-os/tab-objetivos.jpg', caption: 'Objetivos · Metas y Progreso del Periodo' },
+      { src: '/screenshots/gallery/growth-os/tab-reportes.jpg', caption: 'Reportes · Análisis Ejecutivo y Descargables' },
+      { src: '/screenshots/growth-os-login.jpg', caption: 'Acceso Multi-Workspace (Supabase Auth + RLS)' }
+    ],
     stack: ['React 19', 'Vite', 'Supabase RLS', 'PostgreSQL', 'Netlify Functions', 'Tailwind CSS'],
     highlights: [
+      'Acceso directo al portal demo sin login en /demo/cliente/eyeroniq',
       'CRM completo (crm_contacts, crm_activities, pipelines) con control de acceso por rol (Admin / Cliente / Usuario)',
       'Generación oficial de Scorecards de diagnóstico y Cotizaciones PDF con historial',
-      'Integraciones automatizadas con Meta Ads, Google Ads, GA4, Buffer y cron diario de métricas',
-      'Portal público de seguimiento de proyectos por token único (/p/:token)'
+      'Integraciones automatizadas con Meta Ads, Google Ads, GA4, Buffer y cron diario de métricas'
     ],
     crmRelevant: true,
     featured: true,
@@ -39,6 +48,11 @@ export const APPS: AppData[] = [
     version: '1.2.0',
     category: 'CRM & Operaciones',
     screenshot: '/screenshots/eyeroniq-crm.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/eyeroniq-crm/pipeline.jpg', caption: 'Pipeline Comercial · Todos los Leads' },
+      { src: '/screenshots/gallery/eyeroniq-crm/filtered.jpg', caption: 'Filtro Activo por Etapa del Embudo' },
+      { src: '/screenshots/gallery/eyeroniq-crm/new-lead-modal.jpg', caption: 'Alta Rápida de Prospecto · Modal CRM' }
+    ],
     stack: ['React 18', 'TypeScript', 'Netlify Functions', 'Netlify Blobs', 'Tailwind CSS'],
     highlights: [
       'Pipeline comercial con filtros por estado, búsqueda instantánea y acciones directas a WhatsApp',
@@ -66,6 +80,14 @@ export const APPS: AppData[] = [
     version: '2.1.0',
     category: 'CRM & Operaciones',
     screenshot: '/screenshots/eyeroniq-ops.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/eyeroniq-ops/dashboard.jpg', caption: 'Tablero Principal · Proyectos y Tareas' },
+      { src: '/screenshots/gallery/eyeroniq-ops/crm.jpg', caption: 'Pipeline CRM · Prospectos y Clientes' },
+      { src: '/screenshots/gallery/eyeroniq-ops/projects.jpg', caption: 'Gestión de Proyectos y Estatus' },
+      { src: '/screenshots/gallery/eyeroniq-ops/accounting.jpg', caption: 'Contabilidad · Pagos y Cobranza' },
+      { src: '/screenshots/gallery/eyeroniq-ops/hr.jpg', caption: 'RRHH · Directorio y Nómina Quincenal' },
+      { src: '/screenshots/gallery/eyeroniq-ops/dossiers.jpg', caption: 'Expedientes y Brand Kits de Clientes' }
+    ],
     stack: ['React 19', 'React Router v7', 'Vite', 'CRM / ERP', 'Demo Sin Login'],
     highlights: [
       'Acceso directo sin autenticación (Modo Demo Admin con datos interactivos en memoria)',
@@ -93,6 +115,9 @@ export const APPS: AppData[] = [
     version: '1.1.0',
     category: 'CRM & Operaciones',
     screenshot: '/screenshots/business-hub-studio.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/business-hub-studio/01-home.jpg', caption: 'Centro de Aplicaciones y Catálogo Operativo' }
+    ],
     stack: ['React', 'Vite', 'Tailwind CSS'],
     crmRelevant: true,
     status: 'En vivo',
@@ -112,10 +137,14 @@ export const APPS: AppData[] = [
     name: 'Iris · Agente Comercial WhatsApp',
     description:
       'Agente comercial autónomo por WhatsApp corriendo en Raspberry Pi con Evolution API, DeepSeek Flash y MarketSwarm conectado directo al CRM de Growth OS.',
-    url: 'https://eyeroniq.space',
+    url: 'https://eyeroniq.space/demo/cliente/eyeroniq',
     version: '2.0.0',
     category: 'Automatizaciones & IA',
     screenshot: '/screenshots/iris-sales-agent.svg',
+    gallery: [
+      { src: '/screenshots/iris-sales-agent.svg', caption: 'Arquitectura End-to-End · Raspberry Pi -> Growth OS' },
+      { src: '/screenshots/gallery/iris-sales-agent/whatsapp-flow.svg', caption: 'Flujo Conversacional y Sincronización CRM' }
+    ],
     stack: ['Node.js', 'Evolution API', 'Docker Compose', 'Raspberry Pi', 'DeepSeek', 'MarketSwarm', 'Supabase'],
     highlights: [
       'Entrevista diagnóstica automática por WhatsApp y evaluación multiagente con MarketSwarm',
@@ -138,12 +167,18 @@ export const APPS: AppData[] = [
     id: 'lich-ai',
     name: 'Lich AI',
     description:
-      'Aplicación creativa con flujos generativos de IA para exploración visual y diseño asistido.',
+      'Auditoría omnisciente e inteligencia artificial para equipos comerciales que transforma conversaciones de ventas en métricas y acciones dentro del CRM.',
     url: 'https://lich-ai.netlify.app',
     version: '1.0.0',
     category: 'Automatizaciones & IA',
     screenshot: '/screenshots/lich-ai.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/lich-ai/01-home.jpg', caption: 'Portada y Propuesta Lich AI' },
+      { src: '/screenshots/gallery/lich-ai/02-mid.jpg', caption: 'Módulos de Auditoría Comercial' },
+      { src: '/screenshots/gallery/lich-ai/03-lower.jpg', caption: 'Flujo de Análisis y Métricas' }
+    ],
     stack: ['React', 'Vite', 'Generative AI'],
+    crmRelevant: true,
     status: 'En vivo',
     colorClasses: {
       bg: '#8b5cf6',
@@ -165,6 +200,10 @@ export const APPS: AppData[] = [
     version: '1.0.5',
     category: 'Diagnóstico & Herramientas',
     screenshot: '/screenshots/brand-status.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/brand-status/01-home.jpg', caption: 'Panel de Diagnóstico de Marca' },
+      { src: '/screenshots/gallery/brand-status/02-mid.jpg', caption: 'Evaluación de Salud Digital' }
+    ],
     stack: ['React', 'Diagnostics', 'Tailwind CSS'],
     crmRelevant: true,
     status: 'En vivo',
@@ -188,6 +227,11 @@ export const APPS: AppData[] = [
     version: '3.0.0',
     category: 'Clientes & Producción',
     screenshot: '/screenshots/eyeroniq-web.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/eyeroniq-web/01-home.jpg', caption: 'Hero · Sistemas que Escalan Empresas' },
+      { src: '/screenshots/gallery/eyeroniq-web/02-mid.jpg', caption: 'Servicios y Soluciones de IA' },
+      { src: '/screenshots/gallery/eyeroniq-web/03-lower.jpg', caption: 'Casos, Proceso y Contacto' }
+    ],
     stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
     featured: true,
     status: 'En vivo',
@@ -209,6 +253,11 @@ export const APPS: AppData[] = [
     version: '2.0.0',
     category: 'Clientes & Producción',
     screenshot: '/screenshots/galldent.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/galldent/01-home.jpg', caption: 'Portada Clínica Dental Galldent' },
+      { src: '/screenshots/gallery/galldent/02-mid.jpg', caption: 'Tratamientos y Especialidades' },
+      { src: '/screenshots/gallery/galldent/03-lower.jpg', caption: 'Instalaciones y Agenda de Cita' }
+    ],
     stack: ['React', 'Netlify', 'Conversion UX'],
     status: 'En vivo',
     colorClasses: {
@@ -229,6 +278,11 @@ export const APPS: AppData[] = [
     version: '1.2.0',
     category: 'Clientes & Producción',
     screenshot: '/screenshots/spa-bodyperfect.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/spa-bodyperfect/01-home.jpg', caption: 'Portada Spa BodyPerfect' },
+      { src: '/screenshots/gallery/spa-bodyperfect/02-mid.jpg', caption: 'Catálogo de Tratamientos Estéticos' },
+      { src: '/screenshots/gallery/spa-bodyperfect/03-lower.jpg', caption: 'Promociones y Reserva Directa' }
+    ],
     stack: ['React', 'Netlify', 'Tailwind CSS'],
     status: 'En vivo',
     colorClasses: {
@@ -249,6 +303,11 @@ export const APPS: AppData[] = [
     version: '2.0.0',
     category: 'Clientes & Producción',
     screenshot: '/screenshots/ohlib.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/ohlib/01-home.jpg', caption: 'Portada Ohlib' },
+      { src: '/screenshots/gallery/ohlib/02-mid.jpg', caption: 'Sección de Productos y Beneficios' },
+      { src: '/screenshots/gallery/ohlib/03-lower.jpg', caption: 'Detalles y Contacto' }
+    ],
     stack: ['React', 'Vite', 'Netlify'],
     status: 'En vivo',
     colorClasses: {
@@ -269,6 +328,11 @@ export const APPS: AppData[] = [
     version: '2.0.0',
     category: 'Clientes & Producción',
     screenshot: '/screenshots/7r-design.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/7r-design/01-home.jpg', caption: 'Experiencia 7R Design · Red Moon' },
+      { src: '/screenshots/gallery/7r-design/02-mid.jpg', caption: 'Exploración Visual e Interacción' },
+      { src: '/screenshots/gallery/7r-design/03-lower.jpg', caption: 'Detalles del Proyecto' }
+    ],
     stack: ['React', '3D / Motion', 'Netlify'],
     featured: true,
     status: 'En vivo',
@@ -290,6 +354,11 @@ export const APPS: AppData[] = [
     version: '1.4.0',
     category: 'Clientes & Producción',
     screenshot: '/screenshots/cryptopeso.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/cryptopeso/01-home.jpg', caption: 'CryptoPeso (CPMX) · Pagos Digitales' },
+      { src: '/screenshots/gallery/cryptopeso/02-mid.jpg', caption: 'Características y Wallet WebAuthn' },
+      { src: '/screenshots/gallery/cryptopeso/03-lower.jpg', caption: 'Comparativa y Roadmap' }
+    ],
     stack: ['React', 'Polygon', 'WebAuthn', 'Netlify'],
     featured: true,
     status: 'En vivo',
@@ -311,6 +380,11 @@ export const APPS: AppData[] = [
     version: '1.0.0',
     category: 'Clientes & Producción',
     screenshot: '/screenshots/rotary-ticket.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/rotary-ticket/01-home.jpg', caption: 'Registro y Boletos Rotary Puebla' },
+      { src: '/screenshots/gallery/rotary-ticket/02-mid.jpg', caption: 'Información del Evento y Accesos' },
+      { src: '/screenshots/gallery/rotary-ticket/03-lower.jpg', caption: 'Formulario de Registro' }
+    ],
     stack: ['React', 'Ticketing', 'QR / Registro'],
     crmRelevant: true,
     status: 'En vivo',
@@ -332,6 +406,11 @@ export const APPS: AppData[] = [
     version: '1.0.0',
     category: 'Clientes & Producción',
     screenshot: '/screenshots/gestoria-prisma.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/gestoria-prisma/01-home.jpg', caption: 'Portada Gestoría Prisma' },
+      { src: '/screenshots/gallery/gestoria-prisma/02-mid.jpg', caption: 'Servicios de Trámites Empresariales' },
+      { src: '/screenshots/gallery/gestoria-prisma/03-lower.jpg', caption: 'Proceso y Captación de Leads' }
+    ],
     stack: ['React', 'Vite', 'Netlify'],
     status: 'En vivo',
     colorClasses: {
@@ -352,6 +431,11 @@ export const APPS: AppData[] = [
     version: '1.0.0',
     category: 'Clientes & Producción',
     screenshot: '/screenshots/nibara.jpg',
+    gallery: [
+      { src: '/screenshots/gallery/nibara/01-home.jpg', caption: 'Portada Plataforma Nibara' },
+      { src: '/screenshots/gallery/nibara/02-mid.jpg', caption: 'Programas y Ecosistema' },
+      { src: '/screenshots/gallery/nibara/03-lower.jpg', caption: 'Sección Informativa y Contacto' }
+    ],
     stack: ['React', 'Vite', 'Netlify'],
     status: 'En vivo',
     colorClasses: {

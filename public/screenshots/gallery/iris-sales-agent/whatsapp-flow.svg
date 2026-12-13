@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06090e"/>
+      <stop offset="100%" stop-color="#0b1117"/>
+    </linearGradient>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <rect width="1280" height="800" fill="url(#g)"/>
+
+  <!-- Left Panel: WhatsApp Conversation Mockup -->
+  <rect x="56" y="48" width="560" height="704" rx="22" fill="#0d141b" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- WA Header -->
+  <rect x="56" y="48" width="560" height="74" rx="22" fill="#131e27"/>
+  <rect x="56" y="100" width="560" height="22" fill="#131e27"/>
+  <circle cx="104" cy="85" r="20" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-opacity="0.6"/>
+  <text x="104" y="91" text-anchor="middle" fill="#34d399" font-family="Inter, sans-serif" font-size="16" font-weight="700">IR</text>
+  <text x="138" y="80" fill="#ffffff" font-family="Inter, sans-serif" font-size="18" font-weight="700">Iris · Asistente Comercial</text>
+  <text x="138" y="102" fill="#34d399" font-family="monospace" font-size="12">en línea · Evolution API + DeepSeek</text>
+
+  <!-- Chat Bubbles -->
+  <!-- User 1 -->
+  <rect x="200" y="148" width="388" height="62" rx="14" fill="#064e3b"/>
+  <text x="220" y="175" fill="#ecfdf5" font-family="Inter, sans-serif" font-size="14">Hola, vi su anuncio. Queremos automatizar</text>
+  <text x="220" y="195" fill="#ecfdf5" font-family="Inter, sans-serif" font-size="14">leads de Meta Ads y cotizaciones para 2 sedes.</text>
+
+  <!-- Bot 1 -->
+  <rect x="84" y="228" width="430" height="86" rx="14" fill="#18232d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="104" y="255" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14">¡Hola! Con gusto. Para armar tu Scorecard de</text>
+  <text x="104" y="275" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14">diagnóstico: ¿cuántos leads reciben al mes y qué</text>
+  <text x="104" y="295" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14">CRM usan hoy para dar seguimiento?</text>
+
+  <!-- User 2 -->
+  <rect x="190" y="332" width="398" height="62" rx="14" fill="#064e3b"/>
+  <text x="210" y="359" fill="#ecfdf5" font-family="Inter, sans-serif" font-size="14">Unos 180 leads/mes. Hoy todo está en Excel y</text>
+  <text x="210" y="379" fill="#ecfdf5" font-family="Inter, sans-serif" font-size="14">se nos pierden muchos mensajes en WhatsApp.</text>
+
+  <!-- Bot 2 (Scorecard + Quote) -->
+  <rect x="84" y="412" width="450" height="168" rx="14" fill="#18232d" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="104" y="440" fill="#34d399" font-family="monospace" font-size="12" font-weight="700">DIAGNÓSTICO + PROPUESTA OFICIAL GENERADA</text>
+  <text x="104" y="466" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14">Listo. Evaluamos tu embudo con MarketSwarm:</text>
+  <rect x="104" y="482" width="410" height="44" rx="8" fill="#0f172a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="120" y="509" fill="#f8fafc" font-family="monospace" font-size="13">📄 Scorecard_Clinica_2026.pdf · 68/100 pts</text>
+  <rect x="104" y="534" width="410" height="34" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.3"/>
+  <text x="120" y="556" fill="#fcd34d" font-family="monospace" font-size="12">📄 Propuesta_GrowthOS.pdf · Anticipo 50%: $11,250</text>
+
+  <!-- User 3 -->
+  <rect x="240" y="598" width="348" height="48" rx="14" fill="#064e3b"/>
+  <text x="260" y="627" fill="#ecfdf5" font-family="Inter, sans-serif" font-size="14">Me late, envíame los datos para el anticipo.</text>
+
+  <!-- Bot 3 -->
+  <rect x="84" y="662" width="440" height="64" rx="14" fill="#18232d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="104" y="690" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14">¡Perfecto! Actualicé tu estatus en el CRM a</text>
+  <text x="104" y="710" fill="#34d399" font-family="Inter, sans-serif" font-size="14" font-weight="700">Negociación · Esperando anticipo (50%).</text>
+
+  <!-- Right Panel: Real-Time CRM Sync & Deterministic Guardrails -->
+  <rect x="652" y="48" width="572" height="704" rx="22" fill="#0f141c" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="688" y="94" fill="#ffffff" font-family="Inter, sans-serif" font-size="22" font-weight="700">Sincronización en Growth OS CRM</text>
+  <text x="688" y="120" fill="#94a3b8" font-family="Inter, sans-serif" font-size="14">Estado en vivo del prospecto vía growth-sales-ingest.js</text>
+
+  <!-- CRM Contact Card -->
+  <rect x="688" y="148" width="500" height="174" rx="14" fill="#141b26" stroke="#8b5cf6" stroke-opacity="0.4"/>
+  <text x="712" y="178" fill="#c084fc" font-family="monospace" font-size="12" font-weight="700">SUPABASE · crm_contacts</text>
+  <text x="712" y="210" fill="#ffffff" font-family="Inter, sans-serif" font-size="20" font-weight="700">Clínica Dental (2 sedes)</text>
+  <text x="712" y="236" fill="#94a3b8" font-family="monospace" font-size="13">Fuente: WhatsApp · Canal: Meta Ads -> Evolution API</text>
+  <rect x="712" y="258" width="164" height="36" rx="8" fill="#f59e0b" fill-opacity="0.15" stroke="#f59e0b" stroke-opacity="0.5"/>
+  <text x="794" y="281" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="13" font-weight="700">STAGE: NEGOCIACIÓN</text>
+  <rect x="892" y="258" width="172" height="36" rx="8" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="978" y="281" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="13" font-weight="700">SCORECARD: 68 / 100</text>
+
+  <!-- Deterministic Rules Card -->
+  <rect x="688" y="346" width="500" height="186" rx="14" fill="#141b26" stroke="#06b6d4" stroke-opacity="0.4"/>
+  <text x="712" y="378" fill="#22d3ee" font-family="monospace" font-size="12" font-weight="700">REGLAS DETERMINISTAS DE CIERRE</text>
+  <text x="712" y="410" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="15">• El modelo LLM nunca inventa ni modifica precios</text>
+  <text x="712" y="440" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="15">• Lee la mensualidad vigente desde quote-history.js</text>
+  <text x="712" y="470" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="15">• Calcula anticipo exacto del 50% en backend</text>
+  <text x="712" y="500" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="15">• Usa los generadores oficiales scorecardPdf / quotePdf</text>
+
+  <!-- Timeline / crm_activities -->
+  <rect x="688" y="556" width="500" height="168" rx="14" fill="#141b26" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="712" y="588" fill="#94a3b8" font-family="monospace" font-size="12" font-weight="700">BITÁCORA AUTOMÁTICA · crm_activities</text>
+  <text x="712" y="620" fill="#34d399" font-family="monospace" font-size="13">[19:02:11] diagnostic.mjs -> Entrevista completada</text>
+  <text x="712" y="648" fill="#22d3ee" font-family="monospace" font-size="13">[19:02:18] scorecard.mjs  -> PDF generado y enviado</text>
+  <text x="712" y="676" fill="#fbbf24" font-family="monospace" font-size="13">[19:03:04] crm.mjs        -> Propuesta 50% sincronizada</text>
+  <text x="712" y="704" fill="#c084fc" font-family="monospace" font-size="13">[19:03:12] sales-agent-status -> Estado actualizado</text>
+</svg>

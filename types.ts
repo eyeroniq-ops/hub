@@ -4,6 +4,11 @@ export type AppCategory =
   | 'Diagnóstico & Herramientas'
   | 'Clientes & Producción';
 
+export interface AppScreenshot {
+  src: string;
+  caption: string;
+}
+
 export interface AppData {
   id: string;
   name: string;
@@ -12,6 +17,7 @@ export interface AppData {
   version: string;
   category: AppCategory;
   screenshot: string;
+  gallery?: AppScreenshot[];
   stack: string[];
   highlights?: string[];
   crmRelevant?: boolean;
