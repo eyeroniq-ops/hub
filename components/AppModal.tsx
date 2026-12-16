@@ -293,7 +293,11 @@ const AppModal: React.FC<AppModalProps> = ({ app, onClose }) => {
                 className="flex-1 py-3.5 px-6 text-center font-bold text-black bg-white hover:bg-neutral-200 rounded-xl transition-all hover:scale-[1.01] active:scale-[0.99] flex items-center justify-center gap-2"
               >
                 <span>
-                  {isPrivate ? 'ABRIR PLATAFORMA RELACIONADA' : 'ABRIR DEMO EN VIVO'}
+                  {isPrivate
+                    ? 'ABRIR PLATAFORMA RELACIONADA'
+                    : app.secondaryUrl
+                    ? 'ABRIR VISTA CLIENTE'
+                    : 'ABRIR DEMO EN VIVO'}
                 </span>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -310,6 +314,30 @@ const AppModal: React.FC<AppModalProps> = ({ app, onClose }) => {
                   />
                 </svg>
               </a>
+              {app.secondaryUrl && (
+                <a
+                  href={app.secondaryUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 py-3.5 px-6 text-center font-bold text-emerald-300 bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/40 rounded-xl transition-all hover:scale-[1.01] active:scale-[0.99] flex items-center justify-center gap-2"
+                >
+                  <span>{app.secondaryLabel || 'ABRIR VISTA ADMIN'}</span>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    className="h-4 w-4"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                    />
+                  </svg>
+                </a>
+              )}
               <button
                 onClick={onClose}
                 className="py-3.5 px-6 font-semibold text-neutral-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl transition-colors"

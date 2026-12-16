@@ -14,6 +14,8 @@ export interface AppData {
   name: string;
   description: string;
   url: string;
+  secondaryUrl?: string;
+  secondaryLabel?: string;
   version: string;
   category: AppCategory;
   screenshot: string;
