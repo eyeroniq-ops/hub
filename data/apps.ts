@@ -78,7 +78,7 @@ export const APPS: AppData[] = [
   },
   {
     id: 'eyeroniq-ops',
-    name: 'Eyeroniq Ops (Demo Interactivo)',
+    name: 'Eyeroniq Ops',
     description:
       'Versión demo abierta y sin login del ERP/CRM operativo: tablero de métricas, gestión de proyectos, pipeline CRM, expedientes de marca, contabilidad y RRHH/nómina.',
     url: 'https://eyeroniq-ops-demo.netlify.app',
